@@ -1,0 +1,170 @@
+/* .mainIndustries,
+.mainExpertise,
+.mainSourceDiv,
+.mainGotToseat,
+.mainWhatWe {
+  
+  padding: 30px;
+  margin: 30px;
+}
+
+.mainWhatWe {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+}
+
+.newRecruitment {
+  height: 300px;
+  width: 300px;
+  
+}
+
+.mainCardDiv {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.sourceToSeat1,
+.sourceToSeat2,
+.sourceToSeat3 {
+ 
+  padding: 20px;
+ 
+  
+  width: calc(100% - 40px);
+  max-width: 100%;
+  font-size: 25px;
+  margin: auto;
+  margin-top: 20px;
+}
+
+.newRecruitment img{
+  height: 300px;
+  width: 300px;
+}
+.mainWhatWeDiv1 {
+ 
+  padding: 20px;
+  margin: 20px;
+  width: calc(70% - 40px); 
+  max-width: 900px;
+  box-shadow: 20px 20px 50px rgba(0, 0, 0, 0.9);
+}
+
+.mainWhatWeDiv1 h3 {
+  margin-bottom: 10px;
+}
+
+.MainImg11 {
+  max-width: 100%;
+  margin: 10px;
+  height: auto;
+}
+.mainList li{
+font-size: 25px;
+
+}
+.mainPara1{
+      font-size: 25px;
+}
+.mainWhatWeDiv1 li{
+      font-size: 25px;
+}
+
+@media only screen and (max-width: 768px) {
+  .mainIndustries,
+  .mainExpertise,
+  .mainSourceDiv,
+  .mainGotToseat,
+  .mainWhatWe {
+    margin: 20px auto; 
+    padding: 20px; 
+    max-width: 90%; 
+  }
+
+  .sourceToSeat1,
+  .sourceToSeat2,
+  .sourceToSeat3 {
+    width: calc(100% - 40px);
+    max-width: 100%;
+    margin: 10px auto;
+  }
+
+  .gotToSeatPara {
+    max-width: calc(100% - 40px);
+  }
+
+  .mainWhatWeDiv1 {
+    width: calc(100% - 40px);
+  }
+} */
+
+/* MyTeam.css */
+
+.newTeamDiv1 {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.newTeamHeading1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.newteamManDiv {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px; /* spacing between cards */
+}
+
+.newTeamSubDiv {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    width: 350px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.newTeamSubDiv:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+.newTeamImage {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.newTeamheadingdiv {
+    text-align: center;
+}
+
+.newTeamheadingdiv h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.newTeamheadingdiv h3 {
+    font-size: 18px;
+    color: red;
+    margin-bottom: 15px;
+}
+
+.infoAboutDirectors {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+    text-align: justify;
+}
